@@ -2,6 +2,8 @@ Odradjene texture i sprite-ovi.
 
 Todo next week:
 
+-ispis texta na ekranu
+
 -pokecentar sprite
 
 -interakcija sa pokecentrom kad se pridje i stisne neki taster
