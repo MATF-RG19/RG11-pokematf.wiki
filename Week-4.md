@@ -19,6 +19,8 @@ Odradjeno:
 
 Todo:
 
+- cant catch pokemon you own
+
 - battle log prozor (skinut hp, win/lose, caught/not caught)
 
 - min - max attack random attack
