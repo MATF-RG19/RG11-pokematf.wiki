@@ -19,6 +19,10 @@ Odradjeno:
 
 Todo:
 
+- trying to catch or heal also takes a turn
+
+- healing potions that refill in pokecenter
+
 - catching pokemon you own sends it to professor oak
 
 - battle log prozor (skinut hp, win/lose, caught/not caught)
