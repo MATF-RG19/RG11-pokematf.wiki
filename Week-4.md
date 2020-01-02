@@ -19,6 +19,8 @@ Odradjeno:
 
 Todo:
 
+- catching pokemon you own sends it to professor oak
+
 - battle log prozor (skinut hp, win/lose, caught/not caught)
 
 - min - max attack random attack
@@ -29,7 +31,7 @@ Todo:
 
 - zacrneti pokemone koje nema
 
-- igrac inicijalno bira jednog od tri starter pokemona (ili pikachua kao eastern egg)
+- igrac inicijalno bira jednog od tri starter pokemona od professor oaka ( ili pikachua kao eastern egg ako ignorise professor oaka)
 
 
 
