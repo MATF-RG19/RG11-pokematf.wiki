@@ -14,18 +14,15 @@ Done:
 
     battle log prozor (skinut hp, win/lose, caught/not caught) umesto u konzoli
 
+    igrac inicijalno bira jednog od tri starter pokemona
+
+
 Todo:
 
     harder legendary Pokemons require changing multiple basic ones to catch or defeat
 
     zacrneti pokemone koje nema
 
-    igrac inicijalno bira jednog od tri starter pokemona od professor oaka ( ili pikachua kao eastern egg ako ignorise professor oaka)
-
     pokemon lvls
 
     add all gen1 pokemons with script
-
-
-
-
