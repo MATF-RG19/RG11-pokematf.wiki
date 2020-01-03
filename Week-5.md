@@ -10,7 +10,7 @@ Done:
 
     changing pokemons in fight
 
-    catch animacija
+    run animacija
 
 Todo:
 
@@ -18,7 +18,7 @@ Todo:
 
     harder legendary Pokemons require changing multiple basic ones to catch or defeat
 
-    run animacija
+    catch animacija
 
     zacrneti pokemone koje nema
 
