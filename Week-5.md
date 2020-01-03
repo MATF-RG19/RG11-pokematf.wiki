@@ -6,10 +6,10 @@ Done:
 
     min - max attack random attack
 
+    catching pokemon you own sends it to professor oak
+
 
 Todo:
-
-    catching pokemon you own sends it to professor oak
 
     battle log prozor (skinut hp, win/lose, caught/not caught) umesto u konzoli
 
