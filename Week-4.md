@@ -33,6 +33,8 @@ Todo:
 
 - harder legendary Pokemons require changing multiple basic ones to catch or defeat
 
+- catch animacija ili run animacija
+
 - zacrneti pokemone koje nema
 
 - igrac inicijalno bira jednog od tri starter pokemona od professor oaka ( ili pikachua kao eastern egg ako ignorise professor oaka)
