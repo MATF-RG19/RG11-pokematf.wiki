@@ -18,14 +18,13 @@ Done:
 
     all pokemons have random min and max attacks ( legendary pokemons are stronger )
 
+    zacrneti pokemone koje nema
 
 Todo:
 
     fix bug where multiple use of healing potion causes your pokemon to attack wild pokemon
 
     better text on display
-
-    zacrneti pokemone koje nema
 
     pokemon lvls
 
