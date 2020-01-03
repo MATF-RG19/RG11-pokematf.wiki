@@ -10,15 +10,13 @@ Done:
 
     changing pokemons in fight
 
-    run animacija
-
-Todo:
+    run, catch, heal animations
 
     battle log prozor (skinut hp, win/lose, caught/not caught) umesto u konzoli
 
-    harder legendary Pokemons require changing multiple basic ones to catch or defeat
+Todo:
 
-    catch animacija
+    harder legendary Pokemons require changing multiple basic ones to catch or defeat
 
     zacrneti pokemone koje nema
 
