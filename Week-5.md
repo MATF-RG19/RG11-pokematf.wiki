@@ -26,4 +26,8 @@ Todo:
 
     pokemon lvls
 
+    add all gen1 pokemons with script
+
+
+
 
