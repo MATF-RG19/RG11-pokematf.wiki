@@ -8,12 +8,12 @@ Done:
 
     catching pokemon you own sends it to professor oak
 
+    changing pokemons in fight
+
 
 Todo:
 
     battle log prozor (skinut hp, win/lose, caught/not caught) umesto u konzoli
-
-    changing pokemons in fight
 
     harder legendary Pokemons require changing multiple basic ones to catch or defeat
 
