@@ -21,6 +21,8 @@ Done:
 
 Todo:
 
+    fix bug where multiple use of healing potion causes your pokemon to attack wild pokemon
+
     better text on display
 
     zacrneti pokemone koje nema
