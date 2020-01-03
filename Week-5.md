@@ -16,13 +16,16 @@ Done:
 
     igrac inicijalno bira jednog od tri starter pokemona
 
+    all pokemons have random min and max attacks ( legendary pokemons are stronger )
+
 
 Todo:
 
-    harder legendary Pokemons require changing multiple basic ones to catch or defeat
+    better text on display
 
     zacrneti pokemone koje nema
 
     pokemon lvls
 
     add all gen1 pokemons with script
+
