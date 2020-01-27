@@ -1,23 +1,19 @@
 Done:
 
-    Odradjene texture i sprite-ovi.
+    * Implemented texture loading and sprites and added them to the project.
 
 Todo:
 
-    ispis texta na ekranu
+    * Log text on display
 
-    pokecentar sprite
+    * Add Pokecenter sprite
 
-    interakcija sa pokecentrom kad se pridje i stisne neki taster
+    * Pokecenter interaction with player and collision detection with it.
 
-    pokecentar healuje igraceve pokemone
+    * Pokecenter heals players Pokemon.
 
-    igrac inicijalno bira jednog od tri starter pokemona (ili pikachua kao eastern egg)
+    * Player chooses starter Pokemon.
 
-    na neki taster se otvara pokedex sa igracevim trenutnim pokemonima gde je lista svih pokemona, zacrnjeni oni koje nema i pise health i attack kod svakog koji poseduje
+    * Pokedex window with silhouettes of unowned Pokemon.
 
-    Pokemon klasa mozda da olaksa posao
-
-
-
-
+    * Consider Pokemon class for the project.
