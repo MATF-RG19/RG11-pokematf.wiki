@@ -1,17 +1,23 @@
-Odradjene texture i sprite-ovi.
+Done:
 
-Todo next week:
+    Odradjene texture i sprite-ovi.
 
--ispis texta na ekranu
+Todo:
 
--pokecentar sprite
+    ispis texta na ekranu
 
--interakcija sa pokecentrom kad se pridje i stisne neki taster
+    pokecentar sprite
 
--pokecentar healuje igraceve pokemone
+    interakcija sa pokecentrom kad se pridje i stisne neki taster
 
--igrac inicijalno bira jednog od tri starter pokemona (ili pikachua kao eastern egg)
+    pokecentar healuje igraceve pokemone
 
--na neki taster se otvara pokedex sa igracevim trenutnim pokemonima gde je lista svih pokemona, zacrnjeni oni koje nema i pise health i attack kod svakog koji poseduje
+    igrac inicijalno bira jednog od tri starter pokemona (ili pikachua kao eastern egg)
 
--Pokemon klasa mozda da olaksa posao
+    na neki taster se otvara pokedex sa igracevim trenutnim pokemonima gde je lista svih pokemona, zacrnjeni oni koje nema i pise health i attack kod svakog koji poseduje
+
+    Pokemon klasa mozda da olaksa posao
+
+
+
+
