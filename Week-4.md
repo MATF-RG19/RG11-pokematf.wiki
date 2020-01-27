@@ -1,44 +1,42 @@
-Odradjeno:
+Done:
 
-    ispis texta na ekranu
+    * Log text on display.
 
-    pokecentar sprite
+    * Added Pokecenter sprite.
 
-    interakcija sa pokecentrom kad se pridje i stisne neki taster
+    * Collision detection function.
 
-    pokecentar healuje igraceve pokemone
+    * Pokecenter heals players Pokemon.
 
-    na taster se otvara pokedex sa igracevim trenutnim pokemonima gde je lista svih pokemona i pise health i attack kod svakog koji poseduje
+    * Pokedex window with silhouettes of unowned Pokemon.
 
-    Battle display
+    * Stats of owned Pokemon.
 
-    light attack, menjanje hpa, animacija, win/lose
+    * Added battle display.
 
-    capture pokemon
+    * Implemented light attack, damage done to both player and wild Pokemon with attack animation.
+
+    * Capture Pokemon function.
 
 
 Todo:
 
-    trying to catch or heal also takes a turn
+    * Trying to catch or heal Pokemon also takes a turn in battle.
 
-    healing potions that refill in pokecenter
+    * Healing potions that refill in Pokecenter.
 
-    catching pokemon you own sends it to professor oak
+    * Catching pokemon you own sends it to Professor Oak.
 
-    battle log prozor (skinut hp, win/lose, caught/not caught)
+    * Battle log window displaying events that occurred in battle.
 
-    min - max attack random attack
+    * min - max attack values for every Pokemon, light attack does random value in this range.
 
-    changing pokemons in fight
+    * Switching owned Pokemon in fight.
 
-    harder legendary Pokemons require changing multiple basic ones to catch or defeat
+    * Harder legendary Pokemon require changing multiple basic ones to catch or defeat.
 
-    catch animacija ili run animacija
+    * Catch animation
 
-    zacrneti pokemone koje nema
+    * Run animation
 
-    igrac inicijalno bira jednog od tri starter pokemona od professor oaka ( ili pikachua kao eastern egg ako ignorise professor oaka)
-
-
-
-
+    * Choose starter Pokemon
