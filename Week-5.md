@@ -24,11 +24,8 @@ Done:
 
 Todo:
 
-    * Fix bug where multiple use of healing potion causes your Pokemon to attack wild pokemon
+    * Fix bug where multiple use of healing potion causes your Pokemon to attack wild Pokemon.
 
-    * Better text on display
+    * Pokemon lvls.
 
-    * Pokemon lvls
-
-    * Add all gen1 pokemons with script
-
+    * Add all gen1 Pokemon and their evolution with script.
