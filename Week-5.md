@@ -4,29 +4,31 @@ Done:
 
     * Healing potions that refill in Pokecenter.
 
-    * min - max attack
+    * min - max attack values for every Pokemon, light attack does random value in this range.
 
-    catching pokemon you own sends it to professor oak
+    * Catching pokemon you own sends it to Professor Oak.
 
-    changing pokemons in fight
+    * Switching owned Pokemon in fight.
 
-    run, catch, heal animations
+    * Catch animation
 
-    battle log prozor (skinut hp, win/lose, caught/not caught) umesto u konzoli
+    * Run animation
+    
+    * Heal animation
 
-    igrac inicijalno bira jednog od tri starter pokemona
+    * Battle log window displaying events that occurred in battle.
 
-    all pokemons have random min and max attacks ( legendary pokemons are stronger )
+    * Choose starter Pokemon
 
-    zacrneti pokemone koje nema
+    * All pokemons have random min and max attacks in some range ( legendary Pokemon are stronger )
 
 Todo:
 
-    fix bug where multiple use of healing potion causes your pokemon to attack wild pokemon
+    * Fix bug where multiple use of healing potion causes your Pokemon to attack wild pokemon
 
-    better text on display
+    * Better text on display
 
-    pokemon lvls
+    * Pokemon lvls
 
-    add all gen1 pokemons with script
+    * Add all gen1 pokemons with script
 
