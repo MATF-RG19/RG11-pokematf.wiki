@@ -1,10 +1,10 @@
 Done:
 
-    trying to catch or heal also takes a turn
+    * Trying to catch or heal also takes a turn.
 
-    healing potions that refill in pokecenter
+    * Healing potions that refill in Pokecenter.
 
-    min - max attack random attack
+    * min - max attack
 
     catching pokemon you own sends it to professor oak
 
